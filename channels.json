@@ -4,7 +4,7 @@
  "groups": [
   {
    "key": "cctv",
-   "name": "央视",
+   "name": "央视频道",
    "channels": [
     {
      "name": "CCTV1",
@@ -86,7 +86,7 @@
   },
   {
    "key": "ws",
-   "name": "卫视",
+   "name": "卫视频道",
    "channels": [
     {
      "name": "北京卫视",
